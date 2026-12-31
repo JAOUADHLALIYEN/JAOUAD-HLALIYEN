@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">TermAI</string>
+
+    <string name="nav_terminal">الطرفية</string>
+    <string name="nav_ai">المساعد الذكي</string>
+    <string name="nav_files">الملفات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="hint_command">اكتب أمراً أو اسأل ai…</string>
+    <string name="action_run">تشغيل</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_insert">إدراج</string>
+    <string name="action_new_session">جلسة جديدة</string>
+    <string name="action_close_session">إغلاق الجلسة</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_create">إنشاء</string>
+    <string name="action_open_terminal">فتح في الطرفية</string>
+    <string name="action_ask_ai_file">شرح بالذكاء</string>
+    <string name="action_edit">تعديل</string>
+    <string name="label_copied">تم النسخ</string>
+    <string name="label_sandbox_badge">معزول</string>
+    <string name="label_session_default">bash-%1$d</string>
+    <string name="label_new_file">ملف جديد</string>
+    <string name="label_new_folder">مجلد جديد</string>
+    <string name="label_file_name">الاسم</string>
+    <string name="label_empty_dir">المجلد فارغ</string>
+    <string name="label_empty_dir_tip">اضغط + لإنشاء ملف أو مجلد، أو استخدم touch / mkdir في الطرفية.</string>
+    <string name="label_file_saved">تم حفظ %1$s</string>
+    <string name="label_ctrl_active">CTRL+</string>
+    <string name="label_alt_active">ALT+</string>
+    <string name="label_ai_action_run">تشغيل الأمر</string>
+    <string name="label_ai_action_insert">إدراج</string>
+
+    <string name="ai_title">المساعد الذكي</string>
+    <string name="ai_subtitle">مساعد الأوامر والسكربتات</string>
+    <string name="ai_firebase_notice">ميزات الذكاء الاصطناعي تتطلب Firebase — يتم عرض ردود تجريبية.</string>
+    <string name="ai_hint">اسأل عن أوامر Linux أو السكربتات…</string>
+    <string name="ai_context_toggle">تضمين سياق الطرفية</string>
+    <string name="ai_chip_explain_error">إصلاح آخر خطأ</string>
+    <string name="ai_chip_backup">سكربت نسخ احتياطي</string>
+    <string name="ai_chip_find">البحث عن ملفات كبيرة</string>
+    <string name="ai_chip_git">تراجع في Git</string>
+    <string name="ai_empty_title">جاهز لمساعدتك داخل الطرفية</string>
+    <string name="ai_empty_body">اطلب شرح أمر أو كتابة سكربت أو تصحيح خطأ، ثم شغّل الكود مباشرة في الطرفية.</string>
+    <string name="ai_sample_badge">تجريبي</string>
+    <string name="action_send">إرسال</string>
+    <string name="action_clear_chat">مسح المحادثة</string>
+
+    <string name="files_title">ملفات مساحة العمل</string>
+    <string name="files_root_label">~ (الرئيسية)</string>
+    <string name="files_parent_dir">..</string>
+
+    <string name="settings_title">إعدادات الطرفية</string>
+    <string name="settings_theme">الألوان</string>
+    <string name="settings_appearance">العرض</string>
+    <string name="settings_font_size">حجم الخط: %1$d sp</string>
+    <string name="settings_word_wrap">التفاف الأسطر</string>
+    <string name="settings_word_wrap_desc">لف الأسطر الطويلة لتناسب عرض الشاشة</string>
+    <string name="settings_extra_keys">شريط المفاتيح الإضافية</string>
+    <string name="settings_extra_keys_desc">إظهار ESC و TAB و CTRL والأسهم فوق لوحة المفاتيح</string>
+    <string name="settings_timestamps">عرض الطابع الزمني</string>
+    <string name="settings_timestamps_desc">إظهار وقت تنفيذ كل أمر</string>
+    <string name="settings_prompt_style">نمط سطر الأوامر</string>
+    <string name="settings_history">السجل والبيئة</string>
+    <string name="settings_history_count">%1$d أمر محفوظ</string>
+    <string name="settings_clear_history">مسح سجل الأوامر</string>
+    <string name="settings_history_cleared">تم مسح السجل</string>
+    <string name="settings_ai_status_title">حالة الذكاء الاصطناعي</string>
+    <string name="settings_ai_status_body">تتطلب ميزات Gemini هنا Firebase AI Logic. نظراً لتخطي إعداد Firebase، يعمل التطبيق بردود تجريبية واضحة.</string>
+    <string name="settings_environment_title">بيئة معزولة آمنة</string>
+    <string name="settings_environment_body">تُنفذ الأوامر بأمان داخل المجلد الخاص بالتطبيق (%1$s) دون الحاجة لصلاحيات الروت أو التخزين الكامل.</string>
+
+    <string name="desc_back">رجوع</string>
+    <string name="desc_more_options">خيارات إضافية</string>
+    <string name="desc_file_icon">ملف</string>
+    <string name="desc_folder_icon">مجلد</string>
+    <string name="desc_ai_spark">المساعد الذكي</string>
+</resources>

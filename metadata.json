@@ -1,0 +1,8 @@
+{
+  "name": "TermAI",
+  "description": "Android terminal emulator workspace similar to Termux with multi-tab shell sessions, sandboxed filesystem, built-in Unix utilities, and integrated AI command & coding assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

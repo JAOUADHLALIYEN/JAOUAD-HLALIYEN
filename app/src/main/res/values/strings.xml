@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">TermAI</string>
+
+    <!-- Navigation -->
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_ai">AI Copilot</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Terminal -->
+    <string name="hint_command">Enter command or ask ai…</string>
+    <string name="action_run">Run</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_insert">Insert</string>
+    <string name="action_new_session">New session</string>
+    <string name="action_close_session">Close session</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_create">Create</string>
+    <string name="action_open_terminal">Open in Terminal</string>
+    <string name="action_ask_ai_file">Explain with AI</string>
+    <string name="action_edit">Edit</string>
+    <string name="label_copied">Copied to clipboard</string>
+    <string name="label_sandbox_badge">SANDBOX</string>
+    <string name="label_session_default">bash-%1$d</string>
+    <string name="label_new_file">New File</string>
+    <string name="label_new_folder">New Folder</string>
+    <string name="label_file_name">Name</string>
+    <string name="label_empty_dir">Directory is empty</string>
+    <string name="label_empty_dir_tip">Tap + to create a file or folder, or use touch / mkdir in the terminal.</string>
+    <string name="label_file_saved">Saved %1$s</string>
+    <string name="label_ctrl_active">CTRL+</string>
+    <string name="label_alt_active">ALT+</string>
+    <string name="label_ai_action_run">Run command</string>
+    <string name="label_ai_action_insert">Insert</string>
+
+    <!-- AI Copilot -->
+    <string name="ai_title">AI Copilot</string>
+    <string name="ai_subtitle">Command &amp; Script Assistant</string>
+    <string name="ai_firebase_notice">AI features require Firebase — showing sample responses.</string>
+    <string name="ai_hint">Ask about shell commands, scripts, or debugging…</string>
+    <string name="ai_context_toggle">Include terminal context</string>
+    <string name="ai_chip_explain_error">Fix last error</string>
+    <string name="ai_chip_backup">Backup script</string>
+    <string name="ai_chip_find">Find large files</string>
+    <string name="ai_chip_git">Git undo commit</string>
+    <string name="ai_empty_title">Ready to assist in your terminal</string>
+    <string name="ai_empty_body">Ask a Linux question, generate a script, or debug your last command. Tap any code block to run or insert it directly into your active shell.</string>
+    <string name="ai_sample_badge">SAMPLE</string>
+    <string name="action_send">Send</string>
+    <string name="action_clear_chat">Clear chat</string>
+
+    <!-- Files -->
+    <string name="files_title">Workspace Files</string>
+    <string name="files_root_label">~ (HOME)</string>
+    <string name="files_parent_dir">..</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Terminal Settings</string>
+    <string name="settings_theme">Color Theme</string>
+    <string name="settings_appearance">Display</string>
+    <string name="settings_font_size">Font Size: %1$d sp</string>
+    <string name="settings_word_wrap">Soft Wrap Output</string>
+    <string name="settings_word_wrap_desc">Wrap long lines to fit screen width</string>
+    <string name="settings_extra_keys">Extra-Keys Toolbar</string>
+    <string name="settings_extra_keys_desc">Show ESC, TAB, CTRL, arrows &amp; symbols above keyboard</string>
+    <string name="settings_timestamps">Show Timestamps</string>
+    <string name="settings_timestamps_desc">Display command execution time in scrollback</string>
+    <string name="settings_prompt_style">Prompt Style</string>
+    <string name="settings_history">History &amp; Workspace</string>
+    <string name="settings_history_count">%1$d saved commands</string>
+    <string name="settings_clear_history">Clear Command History</string>
+    <string name="settings_history_cleared">Command history cleared</string>
+    <string name="settings_ai_status_title">AI Integration Status</string>
+    <string name="settings_ai_status_body">Gemini in Android apps built here requires Firebase AI Logic. Because Firebase setup was skipped, TermAI currently runs in Sample AI mode with clearly labeled placeholder responses. Enable Firebase anytime to connect live Gemini inference.</string>
+    <string name="settings_environment_title">Sandboxed Environment</string>
+    <string name="settings_environment_body">Commands execute safely inside the app\'s private home directory (%1$s) with zero special storage or root permissions required.</string>
+
+    <!-- Accessibility -->
+    <string name="desc_back">Navigate up</string>
+    <string name="desc_more_options">More options</string>
+    <string name="desc_file_icon">File</string>
+    <string name="desc_folder_icon">Folder</string>
+    <string name="desc_ai_spark">AI Assistant</string>
+</resources>
